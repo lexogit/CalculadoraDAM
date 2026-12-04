@@ -1,0 +1,9 @@
+fetch: Trae la información nueva que hay en el servidor remoto a tu ordenador, pero se queda apartada sin tocar lo que estás haciendo en tu rama actual.
+
+pull: Descarga todo lo nuevo que hay en el repositorio remoto y lo junta de golpe con el trabajo que tienes abierto en tu ordenador.
+
+push: Sube todo el trabajo y los commits que has hecho en local hacia el repositorio en la nube (como GitHub) para que se guarde allí.
+
+merge: Mezcla y une en un solo camino los cambios que tenías guardados en dos ramas diferentes.
+
+clone: Descarga por primera vez un proyecto entero que está en la nube junto con todo su historial directamente a tu ordenador.
